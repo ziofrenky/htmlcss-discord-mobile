@@ -4,9 +4,59 @@
     padding: 0;
 }
 
+.sigmar-regular {
+
+    font-weight: 400;
+    font-style: normal;
+}
+
 body {
     width: 512px;
+    background-color: #1b1976;
+    margin: 0 auto;
 }
+
+#header {
+    width: 100%;
+    position: relative;
+}
+
+.info {
+    margin: 8% 8%;
+}
+
+h1 {
+    font-family: "Sigmar", sans-serif;
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 .debug {
     border: 1px solid red;
