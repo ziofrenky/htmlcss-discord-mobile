@@ -38,6 +38,10 @@ p {
     margin: 0 8%;
 }
 
+.content {
+    text-align: left;
+}
+
 .download {
     background-color: whitesmoke;
     color: black;
@@ -86,12 +90,13 @@ video {
     border-radius: 50px;
     margin: 5% auto 15% auto;
     width: 90%;
-}
 
+}
 
 .pad {
-    padding-left: 10%;
+    margin-left: 6%;
 }
+
 
 
 
