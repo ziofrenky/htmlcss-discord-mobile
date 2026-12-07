@@ -63,9 +63,19 @@ button {
     width: 80%;
     font-size: 16px;
     cursor: pointer;
+    box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
 }
 
-button:hover {}
+button:hover {
+    background-color: #4338ca;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.35);
+}
+
+button:active {
+    transform: translateY(1px) scale(0.98);
+    box-shadow: 0 2px 6px rgba(79, 70, 229, 0.2);
+}
 
 .icon-card {
     position: absolute;
@@ -83,7 +93,16 @@ button:hover {}
     margin: 15% auto;
     width: 90%;
     position: relative;
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1),
+        box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+
 }
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+}
+
 
 video {
     display: block;
