@@ -4,11 +4,7 @@
     padding: 0;
 }
 
-.sigmar-regular {
 
-    font-weight: 400;
-    font-style: normal;
-}
 
 body {
     width: 512px;
@@ -44,7 +40,30 @@ p {
     margin: 0 8%;
 }
 
+.download {
+    background-color: whitesmoke;
+    color: black;
+}
 
+.redirect {
+    background-color: blue;
+
+    color: white;
+}
+
+button {
+
+    display: block;
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 3% auto;
+    width: 80%;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {}
 
 
 
