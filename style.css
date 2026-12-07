@@ -4,8 +4,6 @@
     padding: 0;
 }
 
-
-
 body {
     width: 512px;
     background-color: #1b1976;
@@ -18,18 +16,18 @@ body {
 }
 
 .info {
-    margin-top: 15%;
     padding-left: 8%;
     padding-right: 8%;
+    text-align: center;
 }
 
 h1 {
     font-family: "Sigmar", sans-serif;
     color: white;
     text-transform: uppercase;
-    text-align: center;
     line-height: 1;
-    padding: 2%;
+    padding: 0 2%;
+    margin: 15% auto 5%;
 
 }
 
@@ -65,11 +63,35 @@ button {
 
 button:hover {}
 
+.icon-card {
+    position: absolute;
+    height: 100px;
+    top: -50px;
+    left: 50px;
+}
+
+.card {
+    background-image: url(assets/img/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 1px solid black;
+    border-radius: 50px;
+    margin: 15% auto;
+    width: 90%;
+    position: relative;
+}
+
+video {
+    display: block;
+    border-radius: 50px;
+    margin: 5% auto 15% auto;
+    width: 90%;
+}
 
 
-
-
-
+.pad {
+    padding-left: 10%;
+}
 
 
 
