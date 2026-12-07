@@ -22,7 +22,9 @@ body {
 }
 
 .info {
-    margin: 8% 8%;
+    margin-top: 15%;
+    padding-left: 8%;
+    padding-right: 8%;
 }
 
 h1 {
@@ -30,11 +32,17 @@ h1 {
     color: white;
     text-transform: uppercase;
     text-align: center;
+    line-height: 1;
+    padding: 2%;
 
 }
 
-
-
+p {
+    font-family: "DM Sans", sans-serif;
+    color: white;
+    text-align: center;
+    margin: 0 8%;
+}
 
 
 
